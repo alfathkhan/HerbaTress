@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="description" content="HerbaTress - Organic Hair & Skin Care"/>
+    <title>HerbaTress | Organic Hair & Skin Care</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f4f1ed;
+            color: #2e3d27;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #d5e6d0;
+            padding: 1rem 2rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        header img {
+            height: 60px;
+        }
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #2e3d27;
+            font-weight: bold;
+        }
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: url('https://images.unsplash.com/photo-1616400619173-32bd0a7a14c3?auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+            color: #ffffff;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        .hero p {
+            font-size: 1.2rem;
+        }
+        section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+        .product-card {
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            padding: 20px;
+            max-width: 250px;
+            text-align: left;
+        }
+        .product-card img {
+            width: 100%;
+            border-radius: 8px;
+        }
+        footer {
+            background-color: #2e3d27;
+            color: #fff;
+            text-align: center;
+            padding: 30px 20px;
+        }
+        footer a {
+            color: #fff;
+            margin: 0 10px;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="https://i.ibb.co/NtHpkrX/herbatress-logo.png" alt="HerbaTress Logo" />
+        <nav>
+            <a href="#">Home</a>
+            <a href="#products">Products</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h1>Embrace Nature. Love Your Hair.</h1>
+        <p>Discover the natural power of herbs with HerbaTress.</p>
+    </div>
+
+    <section id="products">
+        <h2>Our Upcoming Products</h2>
+        <div class="products">
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1627308595181-7e6e3d674b01?auto=format&fit=crop&w=500&q=60" alt="Herbal Oil">
+                <h3>Herbal Hair Oil</h3>
+                <p>Infused with amla, neem, and castor oil to nourish your scalp and boost growth.</p>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1583337130417-3346a1d3a1c9?auto=format&fit=crop&w=500&q=60" alt="Aloe Shampoo">
+                <h3>Aloe & Neem Shampoo</h3>
+                <p>Natural cleansing with aloe vera, neem & reetha. No sulfates, no parabens.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About HerbaTress</h2>
+        <p>We believe beauty is rooted in nature. Our products are handmade with the purest herbal ingredients to restore and enhance your natural glow—inside and out.</p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: hello@herbatress.com | Phone: +880 1234 567890</p>
+        <p>Connect with us on social media:</p>
+        <p>
+            <a href="https://facebook.com/herbatress" target="_blank">Facebook</a>
+            <a href="https://instagram.com/herbatress" target="_blank">Instagram</a>
+            <a href="https://tiktok.com/@herbatress" target="_blank">TikTok</a>
+            <a href="https://wa.me/8801234567890" target="_blank">WhatsApp</a>
+        </p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 HerbaTress. All rights reserved.</p>
+    </footer>
+</body>
+</html>
